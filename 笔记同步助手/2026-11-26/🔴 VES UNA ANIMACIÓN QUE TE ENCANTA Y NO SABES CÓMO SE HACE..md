@@ -27,7 +27,7 @@ Te dejo el prompt: 👇 [https://t.co/eNhsIIMnw0](https://t.co/eNhsIIMnw0)
 
 [www.bitmapstudio.com](http://www.bitmapstudio.com)
 
-![Image](https://relay-1.bijitongbu.site/p/b35f58505e43b60967d28823cc02b03e.jpg)
+![[笔记同步助手/images/b35f58505e43b60967d28823cc02b03e_MD5.jpg|Image]]
 
 ![[笔记同步助手/images/2a2bc3988f0b0fa0d36388b09429a51e_MD5.jpg|Image]]
 

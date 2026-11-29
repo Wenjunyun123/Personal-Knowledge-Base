@@ -43,7 +43,7 @@ First, download and open the free, open-source Editroom, then paste the prompt i
 
 Use the following command to register the MCP server:
 
-![视频画面：展示 Antigravity、Renoise 与 Editroom 组合实现 AI 出片和自动剪辑的工作流。](https://relay-1.bijitongbu.site/p/bd525b1853b2e4af9af7c1e98fe28517.jpg)
+![[笔记同步助手/images/4ad5a80c3184c1303cd9d71c282089b4_MD5.jpg|视频画面：展示 Antigravity、Renoise 与 Editroom 组合实现 AI 出片和自动剪辑的工作流。]]
 
 视频画面：展示 Antigravity、Renoise 与 Editroom 组合实现 AI 出片和自动剪辑的工作流。
 
