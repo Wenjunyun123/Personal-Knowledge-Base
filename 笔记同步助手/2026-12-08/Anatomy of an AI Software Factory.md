@@ -499,7 +499,7 @@ Once both tickets were complete, the factory created a consolidated PR on GitHub
 
 It also shows a side-by-side comparison of your app before and after the feature is added using screen shots:
 
-![](https://pbs.twimg.com/media/HY3eOdlaAAAJgSi.png)
+![[笔记同步助手/images/35c6ee3ae981b89a78a50915254e2025_MD5.png]]
 
 ## Bringing the factory to your own project
 
@@ -554,7 +554,7 @@ Point it at work you can specify and keep a person on what escalates. The engine
 
 The factory, the paper tracker and its backlog are open source in the repo, with a README covering setup, configuration and customization. It runs on your existing Claude plan, so one ticket through the line is enough to see it work, and the next step is designing a line of your own.
 
-![](https://pbs.twimg.com/media/HY398ukaIAASg57.jpg)
+![[笔记同步助手/images/a8f7de13235a4bcc8cf7f013f5a977d3_MD5.jpg]]
 
 ---
 

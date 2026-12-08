@@ -159,13 +159,13 @@ Cloudflare 域名和远程隧道配置过程
 
 测试完成后，再从手机和电脑端分别验证上传、下载及同步效果，确保新硬盘已经可以被 CloudDrive 正常调用。
 
-![初始化新硬盘并配置分区和文件系统](https://relay-1.bijitongbu.site/p/1aa487c904a01fa73e3f7f346847cdc0.jpg)
+![[笔记同步助手/images/6460910ad86276e5d1fa0366b06675f9_MD5.jpg|初始化新硬盘并配置分区和文件系统]]
 
 初始化新硬盘并配置分区和文件系统
 
 新硬盘需要完成初始化、分区和文件系统设置。
 
-![在 CloudDrive 中设置存储空间与存储策略](https://relay-1.bijitongbu.site/p/0fa1c2611bbfb23ec802e1b264e94385.jpg)
+![[笔记同步助手/images/6b3e4c48a5168dfe0a82766e173685d7_MD5.jpg|在 CloudDrive 中设置存储空间与存储策略]]
 
 在 CloudDrive 中设置存储空间与存储策略
 
@@ -183,7 +183,7 @@ Cloudflare 域名和远程隧道配置过程
 
 Mac 端还可以在客户端设置中让 CloudDrive 执行数据备份，从而建立“本地 NAS ＋ 云端备份”的组合。
 
-![手机、平板和电脑访问 CloudDrive 的测试结果](https://relay-1.bijitongbu.site/p/c2e1dd0104ae2b2d41953f135c68a654.jpg)
+![[笔记同步助手/images/2826a1624723f50075004915aef35ac8_MD5.jpg|手机、平板和电脑访问 CloudDrive 的测试结果]]
 
 手机、平板和电脑访问 CloudDrive 的测试结果
 
@@ -199,7 +199,7 @@ Mac 端还可以在客户端设置中让 CloudDrive 执行数据备份，从而�
 
 新的结构至少保留两端同步。如果未来容量不足，可以增加多盘位机箱并安装更多硬盘，不需要推倒重来。
 
-![NAS、云盘与移动硬盘组成的数据备份结构](https://relay-1.bijitongbu.site/p/c64b2019ab550cabeaeb010a0651c7fe.jpg)
+![[笔记同步助手/images/f774818bb7b8168c3981f90221ddff56_MD5.jpg|NAS、云盘与移动硬盘组成的数据备份结构]]
 
 NAS、云盘与移动硬盘组成的数据备份结构
 
