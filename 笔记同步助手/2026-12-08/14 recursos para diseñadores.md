@@ -104,9 +104,9 @@ Good interfaces are read the way people read a page: the eye lands on a word, ta
 
 ![[笔记同步助手/images/ec44dc44a66117f1b67155811676a5dc_MD5.jpg|Image]]
 
-![Image](https://relay-1.bijitongbu.site/p/e5d69d8064a385766221cbad9b460781.jpg)
+![[笔记同步助手/images/482aec73a2b243fe1081cf402f064ee4_MD5.jpg|Image]]
 
-![Image](https://relay-1.bijitongbu.site/p/0f3de36fe8995b998932b235ccda1c9a.jpg)
+![[笔记同步助手/images/9e73c0054c264ed799d44cd61ed31df3_MD5.jpg|Image]]
 
 识别 1,281 字 · 本次计费 0 积分 · 积分余额 773
 
