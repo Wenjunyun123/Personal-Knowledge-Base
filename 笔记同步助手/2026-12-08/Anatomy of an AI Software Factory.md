@@ -381,19 +381,19 @@ The harness wraps that loop with tools, memory, context and guardrails. Claude C
 
 A harness is one worker at one workstation. A factory joins many workstations into a defined process, with checks between them and a record of everything that passed through.
 
-![](https://pbs.twimg.com/media/HY3caK_bEAEHxj2.png)
+![[笔记同步助手/images/ea8b3dafdf7d5a77b3088f751e9048be_MD5.png]]
 
 An AI software factory is a defined, repeatable process that takes a request, runs it through stations staffed by coding agents in isolated workspaces, verifies the result independently of the agent that built it, merges it safely, and records what happened so the process itself can be improved.
 
 The definition also rules things out. An agent looping overnight is one station working continuously, Claude Code in the cloud is a workstation somewhere else, and a team of agents with no independent checks is missing the inspection station.
 
-![](https://pbs.twimg.com/media/HY3cepFbsAEbs1M.png)
+![[笔记同步助手/images/7eeafd68ff93f87b1522c75cb4e73a31_MD5.png]]
 
 # Anatomy of an AI software factory
 
 An AI software factory has eight parts. Each one maps to a station on a physical line, and each one is a plain file in Claude Code.
 
-![](https://pbs.twimg.com/media/HY3cjiUbsAASM9l.png)
+![[笔记同步助手/images/c31ebffb5725eaac39ac8a0927466f60_MD5.png]]
 
 Laid out as a project, the whole factory fits in one small folder tree.
 
@@ -435,7 +435,7 @@ Two hooks act as the andon cord (a plug, when pulled stops the production line).
 
 After inspection, the approver agent decides whether a change merges on its own or goes to a person. Schema changes, the factory's own configuration and dependency edits always go to a person.
 
-![](https://pbs.twimg.com/media/HY3c3nfa4AAxFxL.png)
+![[笔记同步助手/images/c374f8b0295f490f98829a47ba51058e_MD5.png]]
 
 Approved changes go through a merge queue that merges one branch at a time and reruns the checks on the combined code before committing. Steps like this should never vary, so they live in a script, the factory CLI, which you can also run from your shell with npm run factory --.
 
@@ -453,7 +453,7 @@ This is one real ticket from the factory's first run on the paper tracker, the d
 
 Ticket T-002 asks for a search box that narrows the list as you type.
 
-![](https://pbs.twimg.com/media/HY3dCavbQAAq6ha.png)
+![[笔记同步助手/images/0ab8e650591368b3b09f4e58b9a0dd1e_MD5.png]]
 
 1\. The ticket is a Markdown file in factory/tickets/, written by hand or created by the listener from a GitHub issue labeled factory. This run started with /factory:run 3, which picked T-002 and two other tickets.
 
@@ -495,7 +495,7 @@ In this example, I ran two tickets simultaneously: one to add the search box we 
 
 Once both tickets were complete, the factory created a consolidated PR on GitHub. You can review all the changes in that PR. Here’s what it looks like.
 
-![](https://pbs.twimg.com/media/HY3eN0ybYAAjunW.png)
+![[笔记同步助手/images/d13f35b8ca3935a606b3af90ac150754_MD5.png]]
 
 It also shows a side-by-side comparison of your app before and after the feature is added using screen shots:
 

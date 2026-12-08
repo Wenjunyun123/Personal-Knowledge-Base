@@ -65,7 +65,7 @@ Windows 与 CloudDrive 共存，本地硬盘负责实际存储。
 
 如果未来需要部署多块硬盘，可以选择多盘位机箱，将原主机硬件迁移过去。例如，部署三块 4 TB 硬盘时，可以采用多盘位机箱。当前只安装一块硬盘，因此无需更换机箱。
 
-![在 Windows 系统中查看处理器、内存和主板信息](https://relay-1.bijitongbu.site/p/1b395b8fe1d885f89bb56785fb600e7a.jpg)
+![[笔记同步助手/images/2ba4f75d8eb0172828a7737e7dd73e11_MD5.jpg|在 Windows 系统中查看处理器、内存和主板信息]]
 
 在 Windows 系统中查看处理器、内存和主板信息
 
@@ -88,7 +88,7 @@ Windows 与 CloudDrive 共存，本地硬盘负责实际存储。
 5.  在手机、平板和其他电脑上进行访问测试。
 6.  确认局域网和远程网络均能正常传输后，再安装正式硬盘。
 
-![Windows 上部署 CloudDrive 的操作界面](https://relay-1.bijitongbu.site/p/38a8125869d91054c8f5f7fa688c22f1.jpg)
+![[笔记同步助手/images/128f2ce6ebac0f0e72a0daced05558f7_MD5.jpg|Windows 上部署 CloudDrive 的操作界面]]
 
 Windows 上部署 CloudDrive 的操作界面
 
@@ -102,7 +102,7 @@ Windows 上部署 CloudDrive 的操作界面
 
 这一环节的重点是避免直接暴露本地服务端口，并通过服务商提供的隧道和访问控制机制完成远程连接。视频也提醒，不要使用不支持 Windows 版本的部署工具或方案。
 
-![Cloudflare 域名和远程隧道配置过程](https://relay-1.bijitongbu.site/p/0393a457d2ecd41f8dd07ec107932b0b.jpg)
+![[笔记同步助手/images/b6fef2513bfd98a59b253a15395d8e37_MD5.jpg|Cloudflare 域名和远程隧道配置过程]]
 
 Cloudflare 域名和远程隧道配置过程
 
@@ -120,7 +120,7 @@ Cloudflare 域名和远程隧道配置过程
 -   **真实序列号：**付款前向卖家索取序列号，并到品牌官网查询保修状态。
 -   **价格与来源：**在翻新价格和可验证的保修条件之间进行权衡。
 
-![希捷 NAS 硬盘及硬盘检测信息](https://relay-1.bijitongbu.site/p/ece826c9e9da55c71b9a26fb6783458a.jpg)
+![[笔记同步助手/images/99760788a58ad825361eabe165b6ad08_MD5.jpg|希捷 NAS 硬盘及硬盘检测信息]]
 
 希捷 NAS 硬盘及硬盘检测信息
 
@@ -140,7 +140,7 @@ Cloudflare 域名和远程隧道配置过程
 
 > 安装时应注意线缆不要接触风扇；拆装硬件前必须关机断电，并避免带电操作。
 
-![将 SATA 硬盘安装到 Windows 主机中](https://relay-1.bijitongbu.site/p/8aeb4368639ad4f73d138a6c5639997c.jpg)
+![[笔记同步助手/images/8aeb4368639ad4f73d138a6c5639997c_MD5.jpg|将 SATA 硬盘安装到 Windows 主机中]]
 
 将 SATA 硬盘安装到 Windows 主机中
 

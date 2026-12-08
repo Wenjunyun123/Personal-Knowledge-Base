@@ -68,7 +68,7 @@ Overlay Studio 中重新设计后的口播动效卡片
 
 本次视频中的 A-roll 动效由国产模型或 Codex 配合生成，B-roll 则由 Opus 生成。作者表示，Overlay Studio 的这次动效升级已经向现有用户开放，使用者更新工具后即可体验。
 
-![两组不同模型生成的动效效果对比](https://relay-1.bijitongbu.site/p/6118a3b3aeff8cdbf198f404c4d429aa.jpg)
+![[笔记同步助手/images/72a9009dc2ef9e8e4df553e6537573a5_MD5.jpg|两组不同模型生成的动效效果对比]]
 
 两组不同模型生成的动效效果对比
 
@@ -78,7 +78,7 @@ Overlay Studio 已通过 GitHub 开源，作者提示用户可前往其 GitHub �
 
 需要注意，套用成熟动效系统并不等于一键完成高质量包装。若要形成个人风格，还需要持续迭代，让大模型逐渐理解自己的排版、审美与内容偏好。这个学习过程无法完全跳过，但通过持续反馈与复盘，可以逐步提高成片的一致性。
 
-![GitHub 上开源的 Overlay Studio 项目页面](https://relay-1.bijitongbu.site/p/c18c7f0530b2cd6edc360e3dab14c6d8.jpg)
+![[笔记同步助手/images/82ac23235c416283c4b0819047598109_MD5.jpg|GitHub 上开源的 Overlay Studio 项目页面]]
 
 GitHub 上开源的 Overlay Studio 项目页面
 

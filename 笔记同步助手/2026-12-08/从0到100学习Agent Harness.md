@@ -264,7 +264,7 @@ GitHub：\[https://github.com/opensandbox-group/OpenSandbox\](https://github.com
 
 ## \- 八、学习研究方法
 
-![](https://pbs.twimg.com/media/HY17mkDbcAAQtje.jpg)
+![[笔记同步助手/images/ef83a9e6f1339bf83a309c1938fbf744_MD5.jpg]]
 
 我建议使用同一套研究方法，先画出整体架构图，识别核心模块、依赖关系和职责边界。再从用户输入开始，追踪完整执行链路： User Input → Agent → Harness → Agent Run → Runtime → Execution Environment → Infrastructure最后重点学习自己目标的部分，过程中一定要注意使用AI,(我建议固定稳定版本+深入源码学习，因为这些项目绝大多数都在继续开发中)
 

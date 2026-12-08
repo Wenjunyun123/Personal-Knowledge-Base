@@ -67,9 +67,9 @@ id: 2c802f63-b96a-4e30-863d-704697077061
 
 ![[笔记同步助手/images/9857bf1e590900350370b9e1ab01518c_MD5.jpg|Image]]
 
-![Image](https://relay-1.bijitongbu.site/p/e7e82dd9b7222e30954c5fcf665ba8ec.jpg)
+![[笔记同步助手/images/0442c4a76153e0c74055f5e46709bc6f_MD5.jpg|Image]]
 
-![Image](https://relay-1.bijitongbu.site/p/05f942fffd36264b9a1bbcf9ffabfc2c.jpg)
+![[笔记同步助手/images/08d1e7b70a52e36f42d269d7d4c8d502_MD5.jpg|Image]]
 
 识别 701 字 · 本次计费 0 积分 · 积分余额 776
 
