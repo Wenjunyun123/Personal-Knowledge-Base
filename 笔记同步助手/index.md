@@ -7,7 +7,7 @@ tags:
   - knowledge-base/index
 sources: []
 created: 2026-08-10
-updated: 2026-11-24
+updated: 2026-12-13
 status: growing
 ---
 
@@ -28,6 +28,7 @@ status: growing
 
 - [[笔记同步助手/wiki/topics/AI 辅助个人知识管理]]
 - [[笔记同步助手/wiki/topics/AI 前端设计与交付实践路线]]
+- [[笔记同步助手/wiki/topics/AI 资源与工具索引]]
 
 ## 核心概念
 
